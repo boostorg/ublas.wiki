@@ -12,4 +12,4 @@ Welcome to the Boost.uBLAS wiki!
 
 ## For Contributors
 
-* [[Guidelines]](https://github.com/boostorg/ublas/wiki/Guidelines-for-Contribution) - Boost development workflow and Boost.uBLAS guidelines
+* [Guidelines](#guidelines-for-contribution) - Boost development workflow and Boost.uBLAS guidelines
