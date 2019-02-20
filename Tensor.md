@@ -1,7 +1,5 @@
-# Tensor
-Boost.uBLAS tensor extension started in 2018 as a GSoC project. The initial implementation and documentation can be found [here](https://github.com/BoostGSoC18/tensor/wiki).
-
 ## Introduction
+Boost.uBLAS tensor extension started in 2018 as a GSoC project. The initial implementation and documentation can be found [here](https://github.com/BoostGSoC18/tensor/wiki).
 
 ### Rationale
 Tensors provide a natural and compact representation for massive multidimensional data with a high dimensionality which occur in disciplines like computational neuroscience, neuroinformatics, pattern/image recognition, signal processing and machine learning. Common numerical methods are for instance the higher-order singular value decomposition (HOSVD) or higher-order orthogonal iterator (HOOI) with no restrictions on the number of tensor dimensions.
