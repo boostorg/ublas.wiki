@@ -13,4 +13,4 @@ Welcome to the Boost.uBLAS wiki!
 ## For Contributors
 
 * [Guidelines](https://github.com/boostorg/ublas/wiki/Guidelines-for-Contribution) - Boost development workflow and Boost.uBLAS guidelines
-* [Future developments]() - New ideas and future developments of Boost.uBlas
+* [Future developments](https://github.com/boostorg/ublas/wiki/Future-developments) - New ideas and future developments of Boost.uBlas
