@@ -284,14 +284,14 @@ is built. For example, all Boost.uBLAS tests can be built and run using:
 
 ```shell
 cd libs/numeric/ublas
-../../b2
+../../../b2 -j8 release toolset=clang cxxflags="-O3" [examples/tensor/][test/tensor][...]
 ```
 
 Run core tests only specifying location of directory with tests:
 
 ```shell
-cd libs/numeric/ublas/test
-../../../b2 -j8
+cd libs/numeric/ublas
+../../../b2 -j8 toolset=clang cxxflags="-O3" test
 ```
 ### Running clang-tidy
 
