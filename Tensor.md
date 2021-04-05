@@ -12,7 +12,7 @@ In the realm of numerical multilinear algebra, a tensor (or hypermatrix) refers 
 ### Preliminaries and Limitations
 Following the presumption of the existing uBLAS implementation, we store tensor elements within a contiguously allocated memory space. We limit ourselves to the implementation of dense tensors and subtensors. Tuning will be based on dense tensors and without using machine dependent assembly instructions or intrinsics. All types shall be in the namespace boost::numeric. All extensions and descriptions are based on the terminology and definitions that are given [here](https://www.boost.org/doc/libs/develop/libs/numeric/ublas/doc/index.html). Following these definitions, our proposal of uBLAS for tensor template types will follow uBlas generalization of vectors for matrices.
 
-In order to use all features of this work, only [tensor.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor.hpp) needs to be included.
+In order to use all features of this work, only [tensor.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/tensor.hpp) needs to be included.
 ```c++
 #include <boost/numeric/ublas/tensor.hpp>
 ```
@@ -210,14 +210,14 @@ Further exampled can be found in the example [einstein_notation.cpp](https://git
 ## Expression Templates
 
 ### Expression Template Types
-There are three types of expression templates that are defined in [expression.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/expression.hpp). A more detailed documentation of tensor expressions is given in [tensor_expression.html](https://www.boost.org/doc/libs/develop/libs/numeric/ublas/doc/tensor/tensor_expression.html).
+There are three types of expression templates that are defined in [expression.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/expression.hpp). A more formal documentation of tensor expressions can be found in [tensor_expression](https://www.boost.org/doc/libs/develop/libs/numeric/ublas/doc/tensor/tensor_expression.html).
 
 1. The templated class `tensor_expression` is required to be a public base of the `tensor`, `binary_tensor_expression` and `unary_tensor_expression` classes. It inherits from `ublas_expression`.
 2. The templated class `binary_tensor_expression` contains a constant reference to a left and right expression that can be evaluated by using the access operator. It inherits from `tensor_expression`.
 3. The templated class `unary_tensor_expression` contains a constant reference to an expression that can be evaluated by using the access operator. It inherits from `tensor_expression`.
 
 ### Generation of Expression Template Instances
-Instances of [tensor expressions](https://github.com/BoostGSoC18/tensor/wiki/Documentation/#expression-template-types) are generated when binary or unary entrywise operations are encountered. 
+Instances of [tensor expressions](https://github.com/boostorg/ublas/wiki/Tensor#expression-template-types) are generated when binary or unary entrywise operations are encountered. 
 
 
 | Operator Type               | Operand                    |Tensor Expression Type     | Example       |
@@ -230,10 +230,10 @@ Instances of [tensor expressions](https://github.com/BoostGSoC18/tensor/wiki/Doc
 
 ### Expression Evaluation
 
-Expressions are evaluated at latest when the assignment operator is encountered. The evaluation time depends on their types. [Entrywise arithmetic tensor operations](https://github.com/BoostGSoC18/tensor/wiki/Documentation/#entrywise-arithmetic-operations) generate expression objects and are evaluated when the assignment operator is encountered. The evaluation functions are located in [expression_evaluation.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/expression_evaluation.hpp)
+Expressions are evaluated at latest when the assignment operator is encountered. The evaluation time depends on their types. [Entrywise arithmetic tensor operations](https://github.com/boostorg/ublas/wiki/Tensor#entrywise-arithmetic-operations) generate expression objects and are evaluated when the assignment operator is encountered. The evaluation functions are located in [expression_evaluation.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/expression_evaluation.hpp)
 
-Other tensor operations such as [computed assignments](https://github.com/BoostGSoC18/tensor/wiki/Documentation/#computed-assignment), [comparison operations](https://github.com/BoostGSoC18/tensor/wiki/Documentation/#comparison) and [special functions](https://github.com/BoostGSoC18/tensor/wiki/Documentation/#special-functions) expression objects are immediately evaluated without generating expression objects. 
+Other tensor operations such as [computed assignments](https://github.com/boostorg/ublas/wiki/Tensor#computed-assignment), [comparison operations](https://github.com/boostorg/ublas/wiki/Tensor#comparison) and [special functions](https://github.com/boostorg/ublas/wiki/Tensor#special-functions) expression objects are immediately evaluated without generating expression objects. 
 
 ### Smart Expression Evaluation
 
-As an addition tensor shapes are retrieved and investigated before evaluation. This is done by using the `if constexpr` expression of the C++17 standard where an instance of an expression template is analyzed. The analysis traverses the expression tree and tests if all tensor shape extents of unary or binary tensor operations are the same. The implementation is found in [expression_evaluation.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/expression_evaluation.hpp).
+As an addition tensor shapes are retrieved and investigated before evaluation. This is done by using the `if constexpr` expression of the C++17 standard where an instance of an expression template is analyzed. The analysis traverses the expression tree and tests if all tensor shape extents of unary or binary tensor operations are the same. The implementation is found in [expression_evaluation.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/expression_evaluation.hpp).
