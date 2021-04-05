@@ -10,7 +10,7 @@ The tensor addition primarily focuses on scientific computing with basic multili
 In the realm of numerical multilinear algebra, a tensor (or hypermatrix) refers to a multiway array. The number of dimensions of a tensor is referred to as its order (sometimes also rank). Therefore, a 0th-order tensor is a scalar, a 1-order tensor a vector and a 2-order tensor a matrix. An element of a p-order tensor is accessible with a multi-index of length p.
 
 ### Preliminaries and Limitations
-Following the presumption of the existing uBLAS implementation, we store tensor elements within a contiguously allocated memory space. We limit ourselves to the implementation of dense tensors and subtensors. Tuning will be based on dense tensors and without using machine dependent assembly instructions or intrinsics. All types shall be in the namespace boost::numeric. All extensions and descriptions are based on the terminology and definitions that are given [here](http://www.boost.org/doc/libs/1_66_0/libs/numeric/ublas/doc/index.html). Following these definitions, our proposal of uBLAS for tensor template types will follow uBlas generalization of vectors for matrices.
+Following the presumption of the existing uBLAS implementation, we store tensor elements within a contiguously allocated memory space. We limit ourselves to the implementation of dense tensors and subtensors. Tuning will be based on dense tensors and without using machine dependent assembly instructions or intrinsics. All types shall be in the namespace boost::numeric. All extensions and descriptions are based on the terminology and definitions that are given [here](https://www.boost.org/doc/libs/develop/libs/numeric/ublas/doc/index.html). Following these definitions, our proposal of uBLAS for tensor template types will follow uBlas generalization of vectors for matrices.
 
 In order to use all features of this work, only [tensor.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor.hpp) needs to be included.
 ```c++
@@ -29,7 +29,7 @@ The implementation of a tensor is adjusted from the definition provided by [Math
 
 Therefore, the templated class tensor is the base container for dense tensors and also a proxy of a one-dimensional sequence container with random-access. Every element `A(i1 i1,i2,…,ip)` of a `p`-order `(n1xn2x...xnp)`-dimensional tensor `A` is mapped to `j`-th element of a one-dimensional sequence container. The mapping to and usage of a one-dimensional sequence container simplifies the management of memory. However, it is not necessary and other types of implementations could be thought of.
 
-This implementation of tensor supports the first-order and last-order orientation where the elements along first- or last-dimension, respectively. In case of the two dimensions, first-order and last-order correspond with the column-major and row-major formats. A detailed description of the template parameters, member types and member functions are given in [tensor.html](https://github.com/Bboostorg/ublas/doc/tensor.html).  
+This implementation of tensor supports the first-order and last-order orientation where the elements along first- or last-dimension, respectively. In case of the two dimensions, first-order and last-order correspond with the column-major and row-major formats. A detailed description of the template parameters, member types and member functions are given in [tensor.html](https://www.boost.org/doc/libs/develop/libs/numeric/ublas/doc/tensor.html).  
 
 
 
@@ -37,7 +37,7 @@ This implementation of tensor supports the first-order and last-order orientatio
 template<class T, class F=first_order, class A=std::vector<T,std::allocator<T>>>
 class tensor;
 ```
-Executable examples are provided in [example_construction_access.cpp](https://github.com/boostorg/ublas/examples/tensor/example_construction_access.cpp).
+Executable examples are provided in [construction_access.cpp](https://github.com/boostorg/ublas/blob/master/examples/tensor/construction_access.cpp).
 
 ### Constructing
 There are several constructors available in order to generate an instance of the tensor template class. The most simple ones are exemplified below.
@@ -49,7 +49,7 @@ auto A = tensor<float>{3,4,2};
 // Elements are stored in the last-order layout
 auto B = tensor<std::complex<double>,last_order>(shape{5,4,3,2});
 ```
-The shape object is an auxiliary class with which dimension extents are stored. Further documentation is given in [extents.html](https://github.com/boostorg/ublas/doc/tensor/extents.html). The user can copy or move construct a tensor object from tensor, matrix and vector expressions. The resulting tensor extents are automatically extracted from the expression.
+The shape object is an auxiliary class with which dimension extents are stored. Further documentation is given in [extents.html](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/extents.hpp). The user can copy or move construct a tensor object from tensor, matrix and vector expressions. The resulting tensor extents are automatically extracted from the expression.
 ```c++
 // Constructs a 2-order tensor from a matrix expression.
 tensor<float> A = matrix<float>(3,4) + 4;
@@ -85,7 +85,7 @@ A.reshape(shape{4,3});  // Eventually, memory is allocated
 If the current size is greater the current number of elements, the container is reduced to its first count elements. If the current size is less than count, additional copies of the specified value are appended.
 
 ### Formatted Output
-The tensor library supports formatted output for convenience by overloading the stream operator `operator<<` of the `std::ostream` class for the tensor tempalte class. The formatted output can be copied into Matlab or Octave environment without any modification.
+The tensor library supports formatted output for convenience by overloading the stream operator `operator<<` of the `std::ostream` class for the tensor template class. The formatted output can be copied into Matlab or Octave environment without any modification.
 ```c++
 auto A = tensor<float>{3,4,2};
 std::iota(A.begin(), A.end(), 0.0f);
@@ -133,7 +133,7 @@ For the examples within the tables,
 
 ### Entrywise Arithmetic Operations
 
-Entrywise arithmetic tensor operations perform a binary or unary operations on tensor, matrix and vector elements with the same multi-index. The operators are overloaded and implemented in [operators_arithmetic.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/operators_arithmetic.hpp). Consequently all objects must have the same shape. Note that none of the operators evaluate the expression but rather construct an expression template with respect to the operation. Expression templates are evaluated when the assignment operator of the tensor is encountered.
+Entrywise arithmetic tensor operations perform a binary or unary operations on tensor, matrix and vector elements with the same multi-index. The operators are overloaded and implemented in [operators_arithmetic.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/operators_arithmetic.hpp). Consequently all objects must have the same shape. Note that none of the operators evaluate the expression but rather construct an expression template with respect to the operation. Expression templates are evaluated when the assignment operator of the tensor is encountered.
 
 | Operations                      |Operators         | Example  |
 | --------------------------------|:----------------:|----------|
@@ -145,7 +145,7 @@ Entrywise arithmetic tensor operations perform a binary or unary operations on t
 
 ### Computed Assignment
 
-Tensor assignments perform a binary or unary operations on tensor, matrix and vector elements with the same multi-index. The operators are overloaded and implemented in [operators_arithmetic.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/operators_arithmetic.hpp). Note that the implementation evaluates the expression.
+Tensor assignments perform a binary or unary operations on tensor, matrix and vector elements with the same multi-index. The operators are overloaded and implemented in [operators_arithmetic.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/operators_arithmetic.hpp). Note that the implementation evaluates the expression.
 
 
 | Operations                         |Operators         | Example             |
@@ -156,7 +156,7 @@ Tensor assignments perform a binary or unary operations on tensor, matrix and ve
 
 ### Comparison
 
-Comparison operations compare tensor elements with the same multi-index. The operators are overloaded and implemented in [operators_comparison.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/operators_comparison.hpp). Consequently all objects must have the same shape. Note that all comparisons are evaluated when the compare operator is encountered and expression objects are not generated.
+Comparison operations compare tensor elements with the same multi-index. The operators are overloaded and implemented in [operators_comparison.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/operators_comparison.hpp). Consequently all objects must have the same shape. Note that all comparisons are evaluated when the compare operator is encountered and expression objects are not generated.
 
 | Operations                      |Operators           | Example  |
 | --------------------------------|:------------------:|----------|
@@ -166,7 +166,7 @@ Comparison operations compare tensor elements with the same multi-index. The ope
 
 ### Special Functions
 
-The following free tensor functions are implemented in [functions.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/functions.hpp). Internally they call generic functions, defined in [multiplication.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/multiplication.hpp) and [algorithms.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/algorithms.hpp), that are implemented in terms of pointers, strides and offsets. Note that the functions are evaluated immediately and no expression object is generated and that you can combine entrywise and compare operations as well as computed assignments with these free functions.
+The following free tensor functions are implemented in [functions.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/functions.hpp). Internally they call generic functions, defined in [multiplication.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/multiplication.hpp) and [algorithms.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/algorithms.hpp), that are implemented in terms of pointers, strides and offsets. Note that the functions are evaluated immediately and no expression object is generated and that you can combine entrywise and compare operations as well as computed assignments with these free functions.
 
 | Operations                 |Operators       | Example                    |
 | ---------------------------|----------------|----------------------------|
@@ -181,7 +181,7 @@ The following free tensor functions are implemented in [functions.hpp](https://g
 | Extract Imaginary Values   | `imag()`       |`auto Y = imag(X);`|
 | Compute Complex Conjugate  | `conj()`       |`auto Y = conj(X);`|
 
-Examples for the usage of special functions are given in [example_prod_expressions.cpp](https://github.com/Bboostorg/ublas/examples/tensor/example_prod_expressions.cpp).
+Examples for the usage of special functions are given in the example file [prod_expressions.cpp](https://github.com/boostorg/ublas/blob/master/examples/tensor/prod_expressions.cpp).
 
 ### Einstein Notation
 Repeating the description provided by [Mathworld](http://mathworld.wolfram.com/EinsteinSummation.html):
@@ -191,7 +191,7 @@ Repeating the description provided by [Mathworld](http://mathworld.wolfram.com/E
 2. Each index can appear at most twice in any term.
 3. Each term must contain identical non-repeated indices.
 
-This implementation provides a convient mechanism to denote tensor contractions and the corresponding tensor contraction operations are called. In other words, the `prod()` functions in the [special function](https://github.com/BoostGSoC18/tensor/wiki/Documentation#special-functions) section are encapsulated. The user can choose from 27 `Index` instances, `_`,`_a`,`_b`,...,`_y`,`_z`, in the `boost::numeric::ublas::indices` namespace for this purpose. The implementation can be found in [einstein.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/einstein.hpp). Using those indices and the overloaded access member function `operator()` of the tensor tempalte class. The positioning of indices, namely contravariant (upper) and covariant (lower) is neglected. For instance a 1-mode tensor-times-vector multiplication can now be expressed as follows:
+This implementation provides a convenient mechanism to denote tensor contractions and the corresponding tensor contraction operations are called. In other words, the `prod()` functions in the [special function](https://github.com/BoostGSoC18/tensor/wiki/Documentation#special-functions) section are encapsulated. The user can choose from 27 `Index` instances, `_`,`_a`,`_b`,...,`_y`,`_z`, in the `boost::numeric::ublas::indices` namespace for this purpose. The implementation is within in [operators_arithmetic.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/operators_arithmetic.hpp). Using those indices and the overloaded access member function `operator()` of the tensor template class. The positioning of indices, namely contravariant (upper) and covariant (lower) is neglected. For instance a 1-mode tensor-times-vector multiplication can now be expressed as follows:
 ```c++
 // equivalent to: tensor_t C1 = B1 + prod(A,v1,1);
 tensor_t C1 = B1 + A(_i,_,_) * v1(_i,_);
@@ -206,11 +206,11 @@ The usage of index types becomes very useful in case of the tensor-tensor-multip
 //equivalent to: tensor_t C2 = T2 + prod(A,B,perm_t{1,2},perm_t{3,1}) + 5;
 tensor_t C2 = T2 + A(_i,_j,_k)*B(_j,_l,_i,_m) + 5;
 ```
-For further expamples, see [example_einstein_notation.cpp](https://github.com/boostorg/ublas//examples/tensor/example_einstein_notation.cpp).
+Further exampled can be found in the example [einstein_notation.cpp](https://github.com/boostorg/ublas/blob/master/examples/tensor/einstein_notation.cpp).
 ## Expression Templates
 
 ### Expression Template Types
-There are three types of expression templates that are defined in [expression.hpp](https://github.com/boostorg/ublas/include/boost/numeric/ublas/tensor/expression.hpp). A more detailed documentation of tensor expressions is given in [tensor_expression.html](https://github.com/boostorg/ublas/doc/tensor/tensor_expression.html).
+There are three types of expression templates that are defined in [expression.hpp](https://github.com/boostorg/ublas/blob/master/include/boost/numeric/ublas/tensor/expression.hpp). A more detailed documentation of tensor expressions is given in [tensor_expression.html](https://www.boost.org/doc/libs/develop/libs/numeric/ublas/doc/tensor/tensor_expression.html).
 
 1. The templated class `tensor_expression` is required to be a public base of the `tensor`, `binary_tensor_expression` and `unary_tensor_expression` classes. It inherits from `ublas_expression`.
 2. The templated class `binary_tensor_expression` contains a constant reference to a left and right expression that can be evaluated by using the access operator. It inherits from `tensor_expression`.
