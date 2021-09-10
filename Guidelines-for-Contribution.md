@@ -4,7 +4,7 @@ If you wish to contribute a new feature or a bug fix, please follow the workflow
 
 ## Table of Content
 
-* [Prerequisites](#prerequisites)
+* [Hints](#prerequisites)
 * [Pull Requests](#pull-requests)
 * [Getting started with Git workflow](#getting-started-with-git-workflow)
   * [1. Clone Boost super-project](#1-clone-boost-super-project)
@@ -17,13 +17,9 @@ If you wish to contribute a new feature or a bug fix, please follow the workflow
   * [Running clang-tidy](#running-clang-tidy)
 * [Guidelines](#guidelines)
 
-## Prerequisites
+## Hints
 
-* C++11 compiler
-* Experience with `git` command line basics.
-* Familiarity with build toolset and development environment of your choice.
-* Although this document tries to present all commands with necessary options,
-  it may be a good idea to skim through the
+* It may be a good idea to skim through the
   [Boost Getting Started](https://www.boost.org/more/getting_started/index.html)
   chapters, especially if you are going to use
   [Boost.Build](https://boostorg.github.io/build/) for the first time.
