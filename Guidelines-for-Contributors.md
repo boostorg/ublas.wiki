@@ -1,5 +1,3 @@
-Boost.uBLAS is a member of [Boost](https://www.boost.org) libraries.
-
 If you wish to contribute a new feature or a bug fix, please follow the workflow explained in this document.
 
 ## Table of Content
