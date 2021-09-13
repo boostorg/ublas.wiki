@@ -1,8 +1,16 @@
-If you wish to contribute a new feature or a bug fix, please follow the workflow explained in this document.
+uBlas is a free and open-source library that is part of the Boost C++ libraries. 
+We welcome anyone who wants to contribute and enhance uBlas by for instance adding new features, fixing software bugs or enhance our software and infrastructure in general. 
+Open features can be found in the [projects](https://github.com/boostorg/ublas/projects) section. 
+Unresolved issues reside in the [issues](https://github.com/boostorg/ublas/issues) section. 
+If you want to discuss and share ideas, you should use our [gitter channel](https://gitter.im/boostorg/ublas) or the [discussions](https://github.com/boostorg/ublas/discussions) section and be sure to have read our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct) before you do so. 
+
+We encourage all first-time contributors to carefully read the [open source guidelines for contribution](https://opensource.guide/how-to-contribute/) and skim through the [Boost Getting Started](https://www.boost.org/more/getting_started/index.html) chapters, especially if you are going to use [Boost.Build](https://boostorg.github.io/build/) for the first time. 
+And also have a look at the Boost's [requirement](https://www.boost.org/development/requirements.html) and the general guidelines [page](https://www.boost.org/development/index.html).
+If you want to contribute you should also be familiar with [Git](https://guides.github.com/introduction/git-handbook/). 
 
 ## Table of Content
-
-* [Hints](#prerequisites)
+* [Copyrights and Licensing](#license)
+* [Workflow](#workflow)
 * [Pull Requests](#pull-requests)
 * [Getting started with Git workflow](#getting-started-with-git-workflow)
   * [1. Clone Boost super-project](#1-clone-boost-super-project)
@@ -15,12 +23,44 @@ If you wish to contribute a new feature or a bug fix, please follow the workflow
   * [Running clang-tidy](#running-clang-tidy)
 * [Guidelines](#guidelines)
 
-## Hints
 
-* It may be a good idea to skim through the
-  [Boost Getting Started](https://www.boost.org/more/getting_started/index.html)
-  chapters, especially if you are going to use
-  [Boost.Build](https://boostorg.github.io/build/) for the first time.
+## Copyrights and Licensing
+
+Source files in uBlas are licensed under [Boost Software License 1.0](https://opensource.org/licenses/BSL-1.0). 
+If your patches include **new files**, we expect all those files to be licensed under the Boost Software License 1.0 and to include the following three lines on the top those files.
+```cpp
+//  Distributed under the Boost Software License, Version 1.0. 
+//  (See accompanying file LICENSE_1_0.txt or 
+//  copy at http://www.boost.org/LICENSE_1_0.txt) 
+```
+With that you are agreeing that such new files can be used, reproduced, displayed, distributed, executed and transmitted according to the Boost software license.
+As a contributor of a new or existing library you can include own copyright notice on your contributions by adding the line
+```cpp
+// Copyright (c) <YearOfCreation> <Author> [<email>]
+```
+on the top of the license comments (with a commented blank line to separate copyright notice from the license part). 
+Note that you are a copyright holder of the files even if you do not specify this line. 
+If you make changes to existing files you can include your copyright notice under the existing ones (keeping the commented blank line).
+More information about copyright notices are provided by the [Linux Foundation](https://www.linuxfoundation.org/blog/copyright-notices-in-open-source-software-projects/).
+Do not change existing copyright notices.
+
+## Git Workflow
+Among many existing [workflows](https://www.atlassian.com/git/tutorials/comparing-workflows), we have decided to mainly work according to the [gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
+It is based on the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) in which all feature development takes place in dedicated branches instead of the main or master branch. 
+We have decided against a [trunk-based development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development) as most of the new features contain many additions and deletions which makes it hard to commit piecewise without breaking the trunk branch. 
+The workflow might change in future when most of the features or contributions contain minor additions.
+
+Boostorg/ublas consists of at least the [master](https://github.com/boostorg/ublas/tree/master) and [develop](https://github.com/boostorg/ublas/tree/develop) branch. 
+The `master` branch stores the official release history, and the `develop` branch serves as an integration branch for features. 
+Features should be named `feature/<feature-name>`, while bug fixes should be named `bugfix/<bugfix-name>`. 
+A release branch does not exist. 
+This encapsulation makes it easy for multiple developers to work on a particular feature without disturbing the main codebase on `master`. 
+Minor adjustments are allowed on `develop` when those changes do not interfere with the flow of other contributors.
+Merging features and bug fixes into `develop` is performed with a [pull-request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
+
+If you do not have write-access you can create a [fork](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks) of boostorg/ublas from which you can request pulls.
+
+
 
 ## Pull Requests
 
@@ -252,6 +292,10 @@ git checkout feature
 git commit -m "Fix variable name"
 git push feature
 ```
+
+
+
+
 
 ## Development
 
