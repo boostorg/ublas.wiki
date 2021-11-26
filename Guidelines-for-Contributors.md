@@ -60,6 +60,20 @@ Merging features and bug fixes into `develop` is performed with a [pull-request]
 
 If you do not have write-access you can create a [fork](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks) of boostorg/ublas from which you can request pulls.
 
+## Git Commits
+
+We want our git commit messages to be human and machine readable as described in [conventional commits](https://www.conventionalcommits.org/) and angular commit message [guidelines](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines).
+
+Commit Message Format
+Each commit message consists of a header, a body and a footer. The header has a special format that includes a type, a scope and a subject:
+
+<type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+The header is mandatory and the scope of the header is optional. Any line of the commit message cannot be longer 100 characters! This allows the message to be easier to read on GitHub as well as in various git tools.
+
 
 
 ## Pull Requests
