@@ -11,14 +11,14 @@ Since 2005, Boost has participated in the Google Summer of Code, initiative, a p
 ### Important Preliminaries
 As an applicant you should have
 1. read the general GSoC student [guidelines](https://google.github.io/gsocguides/student/) and [tips](https://lists.boost.org/Archives/boost/2020/02/248236.php)
- to not apply if you have less than 30h (i.e. 6 hours per day) coding time per week
-2. understand GSoC's [timeline](https://developers.google.com/open-source/gsoc/timeline)
-3. investigated the open tensor [projects](https://github.com/boostorg/ublas/projects)
-4. read the tensor project descriptions in the boostorg [wiki](https://github.com/boostorg/ublas/wiki/Tensor) and 
-5. looked into the previous GSoC projects [GSoC19](https://github.com/BoostGSoC19/tensor/wiki), [GSoC20](https://github.com/BoostGSoC20/ublas/wiki)
-6. visited the GSoC19 gitter [channel](https://gitter.im/BoostGSoC19/ublas) and understand the level of expertise required for uBlas GSoC projects
-7. read Boost.uBlas [guidelines for contributors](https://github.com/boostorg/ublas/wiki/Guidelines-for-Contributors) and our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct)
-8. ask yourself if you
+2. be sure to only apply if you have less than 30h (i.e. 6 hours per day) coding time per week
+3. understand GSoC's [timeline](https://developers.google.com/open-source/gsoc/timeline)
+4. investigated the open tensor [projects](https://github.com/boostorg/ublas/projects)
+5. read the tensor project descriptions in the boostorg [wiki](https://github.com/boostorg/ublas/wiki/Tensor) and 
+6. looked into the previous GSoC projects [GSoC19](https://github.com/BoostGSoC19/tensor/wiki), [GSoC20](https://github.com/BoostGSoC20/ublas/wiki)
+7. visited the GSoC19 gitter [channel](https://gitter.im/BoostGSoC19/ublas) and understand the level of expertise required for uBlas GSoC projects
+8. read Boost.uBlas [guidelines for contributors](https://github.com/boostorg/ublas/wiki/Guidelines-for-Contributors) and our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct)
+9. ask yourself if you
     * are able to apply and understand most of the C++ core [guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
     * an experienced C++ programmer as you will **not have time to learn or experiment with C++ along the way**
     * can solve the competency test and to write a good proposal?
