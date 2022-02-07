@@ -7,10 +7,6 @@ This wiki primarily provides information and guidelines for (potential) contribu
 ### Installation
 Boost.uBlas is a header only library and thus does not need to be installed. Including headers is sufficient. 
 The vector and matrix components mostly depend on the `Boost.Core` library. 
-The 
-
-### Documentation & API reference
-Boost.uBlas has its own Github [pages](https://boostorg.github.io/ublas) which contains the most recent documentation referring to the code of the [develop](https://github.com/boostorg/ublas) branch. The official [documentation](https://www.boost.org/doc/libs/1_78_0/libs/numeric/ublas/doc/index.html) refers to code inside the [master](https://github.com/boostorg/ublas/tree/master) branch.
 
 ### Examples and Tutorials
 Examples how to use tensor types can be found in the examples [folder](https://github.com/boostorg/ublas/tree/master/examples/tensor). Tutorials and examples for vector and matrix types will be provided in future. 
