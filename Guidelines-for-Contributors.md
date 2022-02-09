@@ -307,10 +307,6 @@ git commit -m "Fix variable name"
 git push feature
 ```
 
-
-
-
-
 ## Development
 
 Boost.uBLAS is a [header-only library](https://en.wikipedia.org/wiki/Header-only)
