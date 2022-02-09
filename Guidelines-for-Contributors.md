@@ -2,10 +2,11 @@ uBlas is a free and open-source library that is part of the Boost C++ libraries.
 We welcome anyone who wants to contribute and enhance uBlas by for instance adding new features, fixing software bugs or enhance our software and infrastructure in general. 
 Open features can be found in the [projects](https://github.com/boostorg/ublas/projects) section. 
 Unresolved issues reside in the [issues](https://github.com/boostorg/ublas/issues) section. 
-If you want to discuss and share ideas, you should use our [gitter channel](https://gitter.im/boostorg/ublas) or the [discussions](https://github.com/boostorg/ublas/discussions) section and be sure to have read our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct) before you do so. 
+If you want to discuss and share ideas, you should use the [discussions](https://github.com/boostorg/ublas/discussions) section and announce your discussion point in the [gitter channel](https://gitter.im/boostorg/ublas). 
+Be sure to have read our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct) before you do so. 
 
 We encourage all first-time contributors to carefully read the [open source guidelines for contribution](https://opensource.guide/how-to-contribute/) and skim through the [Boost Getting Started](https://www.boost.org/more/getting_started/index.html) chapters, especially if you are going to use [Boost.Build](https://boostorg.github.io/build/) for the first time. 
-And also have a look at the Boost's [requirement](https://www.boost.org/development/requirements.html) and the general guidelines [page](https://www.boost.org/development/index.html).
+Also have a look at the Boost's [requirement](https://www.boost.org/development/requirements.html) and the general guidelines [page](https://www.boost.org/development/index.html).
 If you want to contribute you should also be familiar with [Git](https://guides.github.com/introduction/git-handbook/). 
 
 ## Table of Content
