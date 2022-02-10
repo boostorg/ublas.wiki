@@ -6,7 +6,7 @@ We assume that you
 * are able to apply and understand most of the C++ [core guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 * have experience with [git](https://guides.github.com/introduction/git-handbook/) and understand collaborative [workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
 * communicate and engage with everyone in the community to behave as describe in our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct)
-* have read the contribution wiki
+* have read the contribution and communication wiki
 
 ## Reading
 We encourage you to
