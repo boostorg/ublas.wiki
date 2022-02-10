@@ -1,15 +1,8 @@
 uBlas is a free and open-source library that is part of the Boost C++ libraries. 
 We welcome anyone who wants to contribute and enhance uBlas by for instance adding new features, fixing software bugs or enhance our software and infrastructure in general. 
-Open features can be found in the [projects](https://github.com/boostorg/ublas/projects) section. 
-Unresolved issues reside in the [issues](https://github.com/boostorg/ublas/issues) section. 
-If you want to discuss and share ideas, you should use the [discussions](https://github.com/boostorg/ublas/discussions) section and announce your discussion point in the [gitter channel](https://gitter.im/boostorg/ublas). 
-Be sure to have read our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct) before you do so. 
-
-We encourage all first-time contributors to carefully read the [open source guidelines for contribution](https://opensource.guide/how-to-contribute/) and skim through the [Boost Getting Started](https://www.boost.org/more/getting_started/index.html) chapters, especially if you are going to use [Boost.Build](https://boostorg.github.io/build/) for the first time. 
-Also have a look at the Boost's [requirement](https://www.boost.org/development/requirements.html) and the general guidelines [page](https://www.boost.org/development/index.html).
-If you want to contribute you should also be familiar with [Git](https://guides.github.com/introduction/git-handbook/). 
 
 ## Table of Content
+* [Prerequisites](#prerequisites)
 * [Copyrights and Licensing](#license)
 * [Workflow](#workflow)
 * [Pull Requests](#pull-requests)
@@ -23,6 +16,35 @@ If you want to contribute you should also be familiar with [Git](https://guides.
   * [Using Boost.Build](#using-boostbuild)
   * [Running clang-tidy](#running-clang-tidy)
 * [Guidelines](#guidelines)
+
+## Prerequisites
+
+Contributing to Boost.uBlas can be quite challenging which is why it is very important to first read and make yourself acquainted with Boost.uBlas.
+We assume that you 
+* you are an experienced C++ programmer who can apply many of the [C++17](https://en.cppreference.com/w/cpp/17) and [C++20](https://en.cppreference.com/w/cpp/20) features 
+* are able to apply and understand most of the C++ [core guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+* have experience with [git](https://guides.github.com/introduction/git-handbook/) and understand collaborative [workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
+* communicate and engage with everyone in the community to behave as describe in our [code of conduct](https://github.com/boostorg/ublas/wiki/Code-of-Conduct)
+* you will read this document until the end
+
+We encourage you to
+* read the [opensource](https://opensource.guide/how-to-contribute/) guidelines if you are new to open source contribution
+* look at the [Boost Getting Started](https://www.boost.org/more/getting_started/index.html) chapters
+* make yourself familiar with Boost specific [design methods](https://www.boost.org/development/requirements.html#Design_and_Programming)
+* skim through Boost's [requirement](https://www.boost.org/development/requirements.html) and the general guidelines [page](https://www.boost.org/development/index.html)
+* understand the Boost.Build system by skimming through its [documentation](https://boostorg.github.io/build/)
+
+If you have never used Boost.uBlas, you should
+* clone and install Boost.uBlas according to the [installation](https://github.com/boostorg/ublas/wiki/Installation) documentation
+* build and play around with already existing [examples](https://github.com/boostorg/ublas/tree/develop/examples/tensor)
+* build and execute [tests](https://github.com/boostorg/ublas/tree/develop/test/tensor)
+
+Make sure you understand how Boost.uBlas contributors communicate:
+- software versioning and feature creation happens in the [code](https://github.com/boostorg/ublas) and [pull requests](https://github.com/boostorg/ublas/pulls) tabs 
+- existing and future projects are placed inside [projects](https://github.com/boostorg/ublas/projects) tab
+- issues and bugs are placed inside the [issues](https://github.com/boostorg/ublas/issues) tab
+- discussions, questions, proposals, etc. usually happen in the [discussions](https://github.com/boostorg/ublas/discussions) tab
+- announcements and short questions are placed and raised in the [gitter channel](https://gitter.im/boostorg/ublas)
 
 ## Git Workflow
 Among many existing [workflows](https://www.atlassian.com/git/tutorials/comparing-workflows), we have decided to mainly work according to the [gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
