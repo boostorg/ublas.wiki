@@ -28,4 +28,3 @@ If you have finished reading and installed Boost.uBlas, the best way to start co
 * to contribute to one of the existing [projects](https://github.com/boostorg/ublas/projects)
 * to discuss and present your solution on the [discussion](https://github.com/boostorg/ublas/discussions) tab and announce it the Boost.ublas gitter [channel](https://gitter.im/boostorg/ublas)
 
-
