@@ -1,4 +1,11 @@
-Contributing the first time to Boost.uBlas can be quite challenging.
+Boost.uBlas is a free and open-source library that is part of the Boost C++ libraries. 
+We welcome contributors who want to enhance uBlas by for instance 
+- adding new features, 
+- fixing software bugs or 
+- enhance our software and infrastructure/documentation. 
+
+Contributing the first time to Boost.uBlas can be quite challenging which is why it is very important to first read and make yourself acquainted with Boost.uBlas. 
+
 
 ## Prerequisites
 We assume that you 
