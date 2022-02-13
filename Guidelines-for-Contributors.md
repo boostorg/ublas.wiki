@@ -27,7 +27,7 @@ We encourage you to
 * look at the [Boost Getting Started](https://www.boost.org/more/getting_started/index.html) chapters
 * make yourself familiar with Boost specific [design methods](https://www.boost.org/development/requirements.html#Design_and_Programming)
 * skim through Boost's [requirement](https://www.boost.org/development/requirements.html) and the general guidelines [page](https://www.boost.org/development/index.html)
-* understand the Boost.Build system by skimming through its [documentation](https://boostorg.github.io/build/)
+* understand the Boost.Build system by skimming through its [documentation](https://www.boost.org/build/doc/html/index.html)
 
 If you have never used Boost.uBlas, you should
 * clone and install Boost.uBlas according to the [installation](https://github.com/boostorg/ublas/wiki/Installation) documentation
