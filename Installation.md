@@ -82,7 +82,7 @@ git branch -vv
 git pull origin develop
 ```
 
-The [b2 invocation](https://boostorg.github.io/build/manual/develop/index.html#bbv2.overview.invocation) explains available options like `toolset`, `variant` and others. Execute `b2` to run all tests built using default `variant=debug` and default `toolset` determined for your development environment. 
+The [b2 invocation](https://www.boost.org/build/doc/html/bbv2/overview/invocation.html) explains available options like `toolset`, `variant` and others. Execute `b2` to run all tests built using default `variant=debug` and default `toolset` determined for your development environment. 
 
 Build examples of Boost.uBLAS assuming that you are in the `boost` folder.
 
