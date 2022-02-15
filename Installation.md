@@ -86,6 +86,8 @@ git pull origin develop
 
 The [b2 invocation](https://www.boost.org/build/doc/html/bbv2/overview/invocation.html) explains available options like `toolset`, `variant` and others. Execute `b2` to run all tests built using default `variant=debug` and default `toolset` determined for your development environment. 
 
+`b2` is similar to `cmake` or `qmake` which is used to build ublas. Refer [Documentation](https://www.boost.org/doc/libs/1_78_0/tools/build/doc/html/index.html) for more information.
+
 Build examples of Boost.uBLAS assuming that you are in the `boost` folder.
 
 ```shell
@@ -108,3 +110,4 @@ git reset --hard
 git submodule foreach --recursive git reset --hard
 git submodule update --init --recursive --jobs 8
 ```
+For running the tests and compiling ublas on your local machine, refer [this](https://github.com/boostorg/ublas/tree/develop/.github/workflows) according to the operating system you have.
