@@ -11,6 +11,13 @@ or
 clang++ --version
 # Ubuntu clang version 11.0.0-2~ubuntu20.04.1
 ```
+For Mac user, the only toolset is clang. Installing gcc with Homebrew is not recommended.
+```
+pple clang version 12.0.5 (clang-1205.0.22.11)
+Target: x86_64-apple-darwin20.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+```
 
 ## Standalone
 uBlas can be compiled without the `boost` super project
@@ -101,6 +108,13 @@ Build tests of Boost.uBLAS assuming that you are in the `boost` folder.
 cd libs/numeric/ublas
 ../../../b2 -j8 release toolset=clang cxxflags="-O3" test/tensor
 ```
+For macbook user, just in the there are errors during the build. 
+```shell
+cd libs/numeric/ublas
+echo "using clang : : clang++ : <cxxflags>"-std=c++20" <linkflags>"-lboost_unit_test_framework" ;" >> ~/user-config.jam
+../../../b2 -j8 test/tensor
+```
+
 **TIP:** If something goes wrong, you end up with incomplete or accidentally modified files in your clone of the super-project repository, or you simply wish to start fresh, then you can clean and reset the whole repository and its modules:
 
 ```shell
