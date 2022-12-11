@@ -91,22 +91,22 @@ git branch -vv
 git pull origin develop
 ```
 
-The [b2 invocation](https://www.boost.org/build/doc/html/bbv2/overview/invocation.html) explains available options like `toolset`, `variant` and others. Execute `b2` to run all tests built using default `variant=debug` and default `toolset` determined for your development environment. 
+The [b2 invocation](https://www.boost.org/build/doc/html/bbv2/overview/invocation.html) explains available options like `toolset`, `variant` and others. Execute `b2` to run all tests built using default `variant=debug` and default `toolset` determined for your development environment. We also use the latest `cxxstd=20` for Boost.uBLAS. 
 
 `b2` is similar to `cmake` or `qmake` which is used to build ublas. Refer [Documentation](https://www.boost.org/doc/libs/1_78_0/tools/build/doc/html/index.html) for more information.
 
-Build examples of Boost.uBLAS assuming that you are in the `boost` folder.
+Build examples of Boost.uBLAS assuming that you are in the `boost` folder. 
 
 ```shell
 cd libs/numeric/ublas
-../../../b2 -j8 release toolset=clang cxxflags="-O3" examples/tensor
+../../../b2 -j8 release toolset=clang cxxstd=20 examples/tensor
 ```
 
 Build tests of Boost.uBLAS assuming that you are in the `boost` folder.
 
 ```shell
 cd libs/numeric/ublas
-../../../b2 -j8 release toolset=clang cxxflags="-O3" test/tensor
+../../../b2 -j8 release toolset=clang cxxstd=20 test/tensor
 ```
 For macbook user, just in the there are errors during the build. 
 ```shell
